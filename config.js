@@ -1,0 +1,45 @@
+window.LUNGOMARE = {
+  "showOpening": true,
+  "video": "hero.mp4",
+  "poster": "hero-poster.jpg",
+  "hours": {
+    "it": "Tutti i giorni · 12:00 – 00:00",
+    "en": "Every day · 12:00 – 00:00"
+  },
+  "booking": {
+    "enabled": true,
+    "endpoint": "https://script.google.com/macros/s/AKfycbx3OAR1oHYP81_CSF4pdfXRdUK0RgHlBU_NZ3hPt7-ziiFBkw2geMgVHJwXmRpqMf-F_Q/exec",
+    "privacyPublished": true,
+    "times": [
+      "12:00",
+      "12:30",
+      "13:00",
+      "13:30",
+      "14:00",
+      "19:00",
+      "19:30",
+      "20:00",
+      "20:30",
+      "21:00",
+      "21:30",
+      "22:00",
+      "22:30"
+    ],
+    "guests": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11+"
+    ],
+    "openingDate": "2026-12-04"
+  },
+  "venue": "lungomare"
+};
+window.LUNGOMARE.menu=window.getDaCarmeloMenu('lungomare');
